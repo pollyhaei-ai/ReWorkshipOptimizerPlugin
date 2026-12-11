@@ -1,0 +1,15 @@
+name: 工房優化器
+author: HappySprite
+description: 去過無人島之後，輸入 /wso 使用。
+punchline: 優化無人島工房訂單。
+repo_url: https://github.com/pollyhaei-ai/ReWorkshipOptimizerPlugin
+icon_url: https://raw.githubusercontent.com/pollyhaei-ai/ReWorkshipOptimizerPlugin/main/Images/icon.png
+image_urls:
+   - https://raw.githubusercontent.com/pollyhaei-ai/ReWorkshipOptimizerPlugin/main/Images/image1.png
+   - https://raw.githubusercontent.com/pollyhaei-ai/ReWorkshipOptimizerPlugin/main/Images/image2.png
+   - https://raw.githubusercontent.com/pollyhaei-ai/ReWorkshipOptimizerPlugin/main/Images/image3.png
+   - https://raw.githubusercontent.com/pollyhaei-ai/ReWorkshipOptimizerPlugin/main/Images/image4.png
+tags:
+   - island
+   - workshop
+   - optimizer
