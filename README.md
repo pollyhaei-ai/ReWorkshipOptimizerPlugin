@@ -1,35 +1,42 @@
-# ReWorkshipOptimizerPlugin
-FFXIV Island Sanctuary Workshop Optimizer Plugin
+# 工房優化器（ReWorkshipOptimizerPlugin）
 
-# Usage
+《Final Fantasy XIV》無人島工房優化插件，繁體中文介面。
+物品同材料名會直接讀遊戲資料顯示，所以繁中服會顯示繁中名。
 
-1. Go to your island
-2. Talk to the Tactful Taskmaster NPC and open the workshop agenda
-3. Open "Review Supply & Demand" window
-4. Type /wso
-5. Select the cycle you want to optimize and select the items you want to craft
-6. Set those items (now in Produced tab) to the in-game workshop agenda
-7. Profit!
+> **只適用於繁中服（Dalamud API 13）。** 國際服裝唔到，唔好下載錯。
 
-NOTE: Predictions on the 1st day of the cycle are not 100% reliable.  You need to do the above during days 1-4 of the cycle to get accurate predictions.
+## 下載同安裝
 
-# Tabs
+1. 去 [Releases](https://github.com/pollyhaei-ai/ReWorkshipOptimizerPlugin/releases/tag/v0.3.2.0) 下載 `ReWorkshipOptimizerPlugin-api13-tc-gamedata-latest.zip`。
+2. 解壓個 zip，記住入面個 DLL 喺邊個資料夾，之後唔好搬走佢。
+3. 遊戲入面打 `/xlsettings` → Experimental → Dev Plugin Locations，加入個 DLL 嘅路徑。
+4. 打 `/xlplugins`，啟用「工房優化器」。
+5. 去無人島之後打 `/wso` 開插件。
 
-## Workshops
-Shows possible combinations of items using all 3 workshows and expected values given Supply/Demand patterns.  Allows you to select which items you'll produce.  These items also need to be set in-game, but will be used by the plugin when calculating future cycle options and profits.
+## 點用
 
-## Produced
-Shows the selected items to be produced.  Selecting items here only has effect within the plugin, it doesn't change your workshop agenda.
+1. 去你嘅無人島。
+2. 開工房議程（workshop agenda），再開供需（Review Supply & Demand）視窗，等插件讀到今個週期嘅供需資料。
+3. 打 `/wso`。
+4. 揀你想優化嘅週期，同想生產嘅物品。
+5. 將揀好嘅物品（會出現喺「已生產」分頁）照樣設定返入遊戲入面嘅工房議程。插件入面揀咗，唔等於遊戲入面已經設定好，兩邊都要做。
+6. 完成，等收成。
 
-## Next Week
-Shows rare materials from the Granery that will popular next week.
+注意：週期第 1 日嘅預測唔係百分百準。想預測準啲，最好喺週期第 1 至 4 日做上面嘅步驟。
 
-## Items
-This tab shows information about all items.  Supply/Demand with an * means it's a prediction.
-It also allows you to specify which items to use and when.
+## 分頁一覽
 
-## Patterns
-Shows predictedicted patterns of Supply/Demand for items for the selected cycle.  Each pattern is represented by CxW or CxS, with x being the cycle in which the itema will peak.  W represents a Weak Pattern (Supply will be Insufficient) and S represents a Strong Pattern (Supply will be Nonexistent).
+- **工房**：用齊工房計出唔同物品組合同預計收益（按供需模式計），可以揀要生產邊啲。揀好之後記得照樣設定返入遊戲嘅工房議程；插件會用呢啲選擇去計之後週期嘅組合同收益。
+- **已生產**：睇返你揀咗生產嘅物品。喺呢度揀只影響插件入面嘅計算，唔會改到遊戲嘅工房議程。
+- **下週**：下星期會受歡迎嘅稀有材料（來自採集隊 Granary）。
+- **物品**：所有物品嘅資料。供需後面有 `*` 代表係預測。可以指定邊啲物品幾時用。
+- **模式**：每個物品喺所選週期嘅供需預測模式，用 `CxW` 或 `CxS` 表示，x 係物品去到高峰嘅週期；W 係弱模式（供應會不足），S 係強模式（供應會完全冇）。
+- **組合**：唔同物品組合同預計收益（按供需模式計），可以揀要生產邊啲，同樣要照樣設定返入遊戲嘅工房議程。
+- **貓耳小圓的請求**：貓耳小圓嘅請求相關資料。
 
-## Combinations
-Shows possible combinations of items and expected values given Supply/Demand patterns.  Allows you to select which items you'll produce.  These items also need to be set in-game, but will be used by the plugin when calculating future cycle options and profits.
+表格欄位可以拖拉移動、改闊度同隱藏，唔會再拉到成版都係。
+
+## 已知事項
+
+- 採集隊任務名暫時仲係英文，唔影響使用。
+- 呢個係個人修改版，唔係原作者嘅官方版本。
